@@ -9,8 +9,10 @@
 </head>
 <body>
 
-</header>
+<?php
 
+include "header.php";
+?>
 <main>
 
   <section class="hero">
@@ -104,7 +106,9 @@
   ?>
 
 </main>
-
+<?php
+include "footer.php";
+?>
 <script src="js/script.js"></script>
 </body>
 </html>

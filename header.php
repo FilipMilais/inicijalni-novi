@@ -20,6 +20,7 @@ echo "Moj prvi php"
       <li><a href="kontakt.html">Kontakt</a></li>
     </ul>
   </nav>
+</header>
 
   <?php
   $naziv_tvrtke="Sentinel Sigurnost d.o.o";

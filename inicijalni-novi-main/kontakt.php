@@ -1,3 +1,4 @@
+<?php require_once "dijelovi/funkcije.php"; ?>
 <?php
 date_default_timezone_set("Europe/Zagreb");
 $dan = (int) date("N");

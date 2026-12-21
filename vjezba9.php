@@ -1,3 +1,4 @@
+<?php require_once "dijelovi/funkcije.php"; ?>
 <?php
 // TSD-4RT | FM | 21.12.2026.
 function kvadrat($broj) {

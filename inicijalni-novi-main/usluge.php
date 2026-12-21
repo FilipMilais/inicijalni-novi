@@ -1,3 +1,4 @@
+<?php require_once "dijelovi/funkcije.php"; ?>
 <?php
 $cijena = 12;
 $popust = 10;

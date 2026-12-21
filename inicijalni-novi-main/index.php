@@ -1,3 +1,4 @@
+<?php require_once "dijelovi/funkcije.php"; ?>
 <!DOCTYPE html>
 <html lang="hr">
 <head>
@@ -47,7 +48,8 @@ include "header.php";
       </div>
     </div>
   </section>
-
+  
+<p><?= pozdravPremaSatu((int) date("G")) ?></p>
 <?php
 $misljenja = [
     ["ime" => "Ana K.", "tekst" => "Brza i stručna usluga.", "ocjena" => 5],

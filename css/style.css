@@ -463,3 +463,7 @@ table.price-table td.price { font-weight: 600; color: var(--color-ink); white-sp
   font-size: 0.82rem;
   margin-bottom: 1rem;
 }
+
+.otvoreno { color: green; }
+.zatvoreno { color: gray; }
+.popust { background-color: #e3f4e3; color: #000; }

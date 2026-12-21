@@ -69,6 +69,15 @@ if ($dan <= 5 && $sat >= 8 && $sat < 16) {
             </div>
 
             <div class="form-field">
+              <label for="zaposlenici">Broj zaposlenika</label>
+<select id="zaposlenici" name="zaposlenici">
+  <?php for ($i = 10; $i <= 200; $i += 10) echo "<option value='$i'>$i</option>"; ?>
+</select>
+
+<label for="godina">Godina osnutka vaše tvrtke</label>
+<select id="godina" name="godina">
+  <?php for ($g = (int) date("Y"); $g >= 1990; $g--) echo "<option value='$g'>$g</option>"; ?>
+</select>
               <label for="email">E-mail <span class="required-mark">*</span></label>
               <input
                 type="email"

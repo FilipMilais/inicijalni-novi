@@ -1,7 +1,4 @@
 <!DOCTYPE html>
-<?php
-// TSD-4RT | FM | 15.10.2026.
-?>
 <html lang="hr">
 <head>
 <meta charset="UTF-8">
@@ -51,7 +48,21 @@ include "header.php";
     </div>
   </section>
 
+<?php
+$misljenja = [
+    ["ime" => "Ana K.", "tekst" => "Brza i stručna usluga.", "ocjena" => 5],
+    ["ime" => "Marko P.", "tekst" => "Vrlo zadovoljni suradnjom.", "ocjena" => 4],
+    ["ime" => "Ivana B.", "tekst" => "Dobra podrška, malo smo čekali.", "ocjena" => 3],
+];
 
+foreach ($misljenja as $m) {
+    echo "<p>„{$m['tekst']}” – {$m['ime']}<br>";
+    for ($i = 1; $i <= 5; $i++) {
+        echo $i <= $m["ocjena"] ? "★" : "☆";
+    }
+    echo "</p>";
+}
+?>
 
   <section class="section">
     <div class="container">

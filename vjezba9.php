@@ -12,3 +12,15 @@ echo kvadrat(7) . "<br>";
 echo kvadrat(kvadrat(2)) . "<br>";  
 echo formatirajCijenu(1234.5);      
 ?>
+
+<?php
+function ukupnoSPdv($cijena, $stopa = 0.25) {
+    return $cijena * (1 + $stopa);
+}
+
+function trajanje($minute) {
+    $h = intdiv($minute, 60);
+    $min = $minute % 60;
+    return $h > 0 ? "$h h $min min" : "$min min";
+}
+?>

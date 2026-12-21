@@ -1,3 +1,19 @@
+<?php
+date_default_timezone_set("Europe/Zagreb");
+$dan = (int) date("N");
+$sat = (int) date("G");
+
+if ($dan <= 5 && $sat >= 8 && $sat < 16) {
+    $poruka = "Otvoreno – radimo do 16:00";
+    $klasa = "otvoreno";
+} elseif ($dan === 6 && $sat >= 9 && $sat < 13) {
+    $poruka = "Otvoreno – radimo do 13:00";
+    $klasa = "otvoreno";
+} else {
+    $poruka = "Zatvoreno";
+    $klasa = "zatvoreno";
+}
+?>
 <!DOCTYPE html>
 <?php
 // TSD-4RT | FM | 15.10.2026.
@@ -129,6 +145,13 @@
         <ul>
           <li>Pon–Pet, 8:00–16:00</li>
           <li><a href="mailto:info@sentinelsigurnost.hr">info@sentinelsigurnost.hr</a></li>
+          <table>
+  <tr><th>Dan</th><th>Radno vrijeme</th></tr>
+  <tr><td>Ponedjeljak – petak</td><td>8:00 – 16:00</td></tr>
+  <tr><td>Subota</td><td>9:00 – 13:00</td></tr>
+  <tr><td>Nedjelja</td><td>Zatvoreno</td></tr>
+</table>
+<p class="<?= $klasa ?>"><?= $poruka ?></p>
           <li><a href="tel:+38512345678">+385 1 234 5678</a></li>
           <li>Ilica 100, 10000 Zagreb</li>
         </ul>

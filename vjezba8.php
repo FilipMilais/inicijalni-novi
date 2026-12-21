@@ -26,4 +26,119 @@ echo "</p>";
   <?php foreach ($dani as $d) echo "<li>$d</li>"; ?>
 </ol>
 
+<h2>B1</h2> 
+
+<?php 
+
+$tvrtka = ["naziv" => "Sentinel Sigurnost", "grad" => "Zagreb", "godinaOsnutka" => 2026]; 
+
+ 
+ 
+
+echo "<p>" . $tvrtka["naziv"] . " iz grada " . $tvrtka["grad"] . " radi od " . $tvrtka["godinaOsnutka"] . ".</p>"; 
+
+ 
+ 
+
+$tvrtka["email"] = "info@sentinelsigurnost.hr"; 
+
+ 
+ 
+
+echo "<ul>"; 
+
+foreach ($tvrtka as $k => $v) { 
+
+    echo "<li>$k: $v</li>"; 
+
+} 
+
+echo "</ul>"; 
+
+?> 
+
+ 
+ 
+
+<h2>B2</h2> 
+
+<table> 
+
+  <tr><th>Usluga</th><th>Cijena</th></tr> 
+
+  <?php 
+
+  $usluge = [ 
+
+      ["naziv" => "Procjena rizika", "cijena" => 450], 
+
+      ["naziv" => "Sigurnosna analiza", "cijena" => 1280], 
+
+      ["naziv" => "Edukacija zaposlenika", "cijena" => 300], 
+
+  ]; 
+
+ 
+ 
+
+  $ukupno = 0; 
+
+  $brojJeftinih = 0; 
+
+  $max = $usluge[0]; 
+
+ 
+ 
+
+  foreach ($usluge as $u) { 
+
+      echo "<tr><td>{$u['naziv']}</td><td>{$u['cijena']} €</td></tr>"; 
+
+      $ukupno += $u["cijena"]; 
+
+      if ($u["cijena"] < 500) $brojJeftinih++; 
+
+      if ($u["cijena"] > $max["cijena"]) $max = $u; 
+
+  } 
+
+  ?> 
+
+</table> 
+
+<p>Zbroj svih cijena je <?= $ukupno ?> €.</p> 
+
+<p>Najskuplja je <?= $max["naziv"] ?> (<?= $max["cijena"] ?> €).</p> 
+
+<p>Ispod 500 € stoje <?= $brojJeftinih ?> usluge.</p> 
+
+ 
+ 
+
+<h2>B3</h2> 
+
+<?php 
+
+$ocjene = [4, 5, 3, 5, 2]; 
+
+echo "<p>Prosjek: " . number_format(array_sum($ocjene) / count($ocjene), 2, ",", ".") . "</p>"; 
+
+ 
+ 
+
+rsort($ocjene); 
+
+echo "<p>Od najveće do najmanje: " . implode(", ", $ocjene) . "</p>"; 
+
+?> 
+
+<ul> 
+
+  <?php foreach (explode(",", "HTML,CSS,PHP,SQL") as $jezik) echo "<li>$jezik</li>"; ?> 
+
+</ul> 
+
+</body> 
+
+</html> 
 

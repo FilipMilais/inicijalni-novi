@@ -1,3 +1,7 @@
+<?php
+$cijena = 12;
+$popust = 10;
+?>
 <!DOCTYPE html>
 <?php
 // TSD-4RT | FM | 15.10.2026.ž
@@ -165,6 +169,21 @@ $cijena3 = "300 eura";
       <p class="price-note">Za tvrtke kojima je potrebna kombinacija više usluga (npr. procjena rizika + edukacija) izrađujemo paketnu ponudu s popustom. Javite nam se putem <a href="kontakt.html">kontakt forme</a> za točan izračun.</p>
     </div>
   </section>
+
+  <table>
+  <tr><th>Broj računala</th><th>Mjesečno</th></tr>
+  <?php
+  for ($i = 5; $i <= 50; $i += 5) {
+      $iznos = $i * $cijena;
+      $klasa = "";
+      if ($i >= 20) {
+          $iznos = $iznos * (1 - $popust / 100);
+          $klasa = "popust";
+      }
+      echo "<tr class='$klasa'><td>$i</td><td>" . number_format($iznos, 2, ",", ".") . " €</td></tr>";
+  }
+  ?>
+</table>
 
   <section class="section">
     <div class="container" style="text-align:center;">
